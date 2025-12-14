@@ -1,0 +1,5 @@
+What is the capital city of France?|Paris,London,Rome,Berlin|1
+Who wrote the book 'Wings of Fire'?|APJ Abdul Kalam
+Which is the largest planet in our solar system?|Earth,Mars,Jupiter,Venus|3
+What is the national currency of Japan?|Yen
+Which is the longest river in the world?|Nile,Amazon,Yangtze,Mississippi|1
